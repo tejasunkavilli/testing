@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T16:57:25 IST" name="Default suite" finished-at="2026-02-03T16:57:59 IST" duration-ms="33782">
+    <groups>
+    </groups>
+    <test started-at="2026-02-03T16:57:25 IST" name="Default test" finished-at="2026-02-03T16:57:59 IST" duration-ms="33782">
+      <class name="TestNG.SampleTest">
+        <test-method signature="TestFacebook()[pri:0, instance:TestNG.SampleTest@c730b35]" started-at="2026-02-03T16:57:25 IST" name="TestFacebook" finished-at="2026-02-03T16:57:47 IST" duration-ms="22018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestFacebook -->
+        <test-method signature="TestFacebook1()[pri:0, instance:TestNG.SampleTest@c730b35]" started-at="2026-02-03T16:57:47 IST" name="TestFacebook1" finished-at="2026-02-03T16:57:53 IST" duration-ms="5172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestFacebook1 -->
+        <test-method signature="TestGoggle()[pri:0, instance:TestNG.SampleTest@c730b35]" started-at="2026-02-03T16:57:53 IST" name="TestGoggle" finished-at="2026-02-03T16:57:59 IST" duration-ms="6514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestGoggle -->
+      </class> <!-- TestNG.SampleTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
